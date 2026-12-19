@@ -1,12 +1,14 @@
 <?php
-/**
- * Exercise 2 - Print Multiplication Table
- * Objective: use nested loops (a loop inside a loop).
+/*
+ * Student Name: Pham Thi Ngoc Linh
+ * Student ID: 23070516
+ * Date: 2026-12-20
+ * Assignment: INS3064 - Week 02 - Exercise B (Multiplication Table)
  */
 
-$startNumber = 2;   // first table to print
-$endNumber   = 9;   // last table to print
-$maxTimes    = 10;  // each table runs from 1 x n ... 10 x n
+$startNumber = 2;   // First table to print
+$endNumber   = 9;   // Last table to print
+$maxTimes    = 10;  // Each table runs from 1 x n ... 10 x n
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -125,7 +127,8 @@ $maxTimes    = 10;  // each table runs from 1 x n ... 10 x n
 		.card td:last-child { text-align: right; }
 
 		.card td { padding: 9px 18px; border-top: 1px solid var(--line); color: var(--ink); }
-		.card tbody tr:hover td { background: #fbfcfe; }
+		.card tbody tr:nth-child(even) td { background: #f8fafc; }
+		.card tbody tr:hover td { background: #fff4ed; }
 
 		.product { color: var(--accent-dark); font: 700 16px Georgia, serif; }
 
@@ -145,6 +148,7 @@ $maxTimes    = 10;  // each table runs from 1 x n ... 10 x n
 		.summary tbody th { color: white; background: var(--ink); }
 		.summary thead th:first-child { color: #ff987b; }
 		.summary td { color: var(--muted); }
+		.summary tbody tr:nth-child(even) td { background: #f8fafc; }
 		.summary td:hover { color: var(--accent-dark); background: var(--soft); }
 		.summary .square { color: var(--accent-dark); background: var(--soft); }
 	</style>
@@ -152,7 +156,7 @@ $maxTimes    = 10;  // each table runs from 1 x n ... 10 x n
 <body>
 	<main>
 		<header>
-			<p class="eyebrow">Session 02 / Exercise 2</p>
+			<p class="eyebrow">Session 02 / Exercise B</p>
 			<h1>Multiplication table</h1>
 			<p class="intro">
 				Tables <?= $startNumber ?> through <?= $endNumber ?> printed with nested loops:
@@ -220,4 +224,3 @@ $maxTimes    = 10;  // each table runs from 1 x n ... 10 x n
 	</main>
 </body>
 </html>
-

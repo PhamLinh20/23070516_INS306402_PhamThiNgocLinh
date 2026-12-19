@@ -1,10 +1,5 @@
 <?php
-/*
- * Student Name: Pham Thi Ngoc Linh
- * Student ID: 23070516
- * Date: 2026-12-20
- * Assignment: INS3064 - Week 01 - Exercise C (Time-based Greeting)
- */
+
 
 // Set timezone to Vietnam (UTC+7) so date("G") matches local time
 date_default_timezone_set('Asia/Ho_Chi_Minh');

@@ -1,27 +1,28 @@
 <?php
+/*
+ * Student Name: Pham Thi Ngoc Linh
+ * Student ID: 23070516
+ * Date: 2026-12-20
+ * Assignment: INS3064 - Week 02 - Exercise A (BMI Calculator)
+ */
+
 $height = '';
-$weight = '';
-$bmi = null;
-$assessment = '';
-$error = '';
+$weight = '';$bmi = null;
+$assessment = '';$error = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $height = trim($_POST['height'] ?? '');
     $weight = trim($_POST['weight'] ?? '');
 
-    if (!is_numeric($height) || !is_numeric($weight) || (float) $height <= 0 || (float) $weight <= 0) {
-        $error = 'Vui lòng nhập chiều cao và cân nặng là số lớn hơn 0.';
+    if (!is_numeric($height) || !is_numeric($weight) || (float)$height <= 0 || (float) $weight <= 0) {$error = 'Please enter valid positive numbers for height and weight.';
     } else {
-        $height = (float) $height;
-        $weight = (float) $weight;
-        $bmi = $weight / ($height ** 2);
+        $height = (float)$height;
+        $weight = (float)$weight;
+        $bmi = round($weight / ($height ** 2), 2);
 
-        if ($bmi < 18.5) {
-            $assessment = 'Underweight';
-        } elseif ($bmi < 25) {
-            $assessment = 'Normal';
-        } elseif ($bmi < 30) {
-            $assessment = 'Overweight';
+        if ($bmi < 18.5) {$assessment = 'Underweight';
+        } elseif ($bmi < 25) {$assessment = 'Normal weight';
+        } elseif ($bmi < 30) {$assessment = 'Overweight';
         } else {
             $assessment = 'Obese';
         }
@@ -195,8 +196,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <p class="error"><?= htmlspecialchars($error) ?></p>
         <?php elseif ($bmi !== null): ?>
             <section class="result" aria-live="polite">
-                <p>BMI: <?= number_format($bmi, 2) ?></p>
-                <p>Assessment: <?= htmlspecialchars($assessment) ?></p>
+                <p><strong>Height:</strong> <?= htmlspecialchars((string) $height) ?> m</p>
+                <p><strong>Weight:</strong> <?= htmlspecialchars((string) $weight) ?> kg</p>
+                <p><strong>BMI:</strong> <?= $bmi ?></p>
+                <p><strong>Category:</strong> <?= htmlspecialchars($assessment) ?></p>
             </section>
         <?php endif; ?>
     </main>
