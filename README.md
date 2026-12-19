@@ -10,15 +10,15 @@
 
 ## Weekly Summary
 
-| Week | Topic | Exercises | Homework | Demo Video |
-| --- | --- | --- | --- | --- |
-| Week 01 | PHP Basics | [Week_01](./Week_01/README.md) | [Week_01/Homework](./Week_01/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 02 | PHP Control Structures & Functions | [Week_02](./Week_02/README.md) | [Week_02/Homework](./Week_02/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 03 | PHP Forms & Sessions | [Week_03](./Week_03/README.md) | [Week_03/Homework](./Week_03/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 04 | MySQL Database Design & DDL | [Week_04](./Week_04/README.md) | [Week_04/Homework](./Week_04/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 05 | SQL CRUD & Reporting Queries | [Week_05](./Week_05/README.md) | [Week_05/Homework](./Week_05/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 06 | Database Normalization & Schema Design | [Week_06](./Week_06/README.md) | [Week_06/Homework](./Week_06/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
-| Week 07 | Advanced SQL Queries | [Week_07](./Week_07/README.md) | [Week_07/Homework](./Week_07/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week | Topic | Exercises | Homework | Exercise Demo | Homework Demo |
+| --- | --- | --- | --- | --- | --- |
+| Week 01 | PHP Basics | [Week_01](./Week_01/README.md) | [Week_01/Homework](./Week_01/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 02 | PHP Control Structures & Functions | [Week_02](./Week_02/README.md) | [Week_02/Homework](./Week_02/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 03 | PHP Forms & Sessions | [Week_03](./Week_03/README.md) | [Week_03/Homework](./Week_03/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 04 | MySQL Database Design & DDL | [Week_04](./Week_04/README.md) | [Week_04/Homework](./Week_04/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 05 | SQL CRUD & Reporting Queries | [Week_05](./Week_05/README.md) | [Week_05/Homework](./Week_05/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 06 | Database Normalization & Schema Design | [Week_06](./Week_06/README.md) | [Week_06/Homework](./Week_06/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
+| Week 07 | Advanced SQL Queries | [Week_07](./Week_07/README.md) | [Week_07/Homework](./Week_07/Homework/README.md) | [Watch on YouTube](YOUR_YOUTUBE_LINK) | [Watch on YouTube](YOUR_YOUTUBE_LINK) |
 
 ## How to Run
 
