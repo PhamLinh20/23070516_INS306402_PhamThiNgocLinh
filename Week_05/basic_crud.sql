@@ -1,3 +1,9 @@
+/*
+ * Student Name: Pham Thi Ngoc Linh
+ * Student ID: 23070516
+ * Assignment: INS3064 - Week 05 - Exercise A (Basic CRUD)
+ */
+
 -- 1. CREATE AND INITIALIZE DATABASE
 DROP DATABASE IF EXISTS store_db;
 CREATE DATABASE store_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -19,27 +25,39 @@ CREATE TABLE products (
 INSERT INTO products (name, price, stock, category) VALUES
 ('Logitech MX Master 3S Wireless Mouse', 99.99, 25, 'Electronics'),
 ('Dell UltraSharp 27-inch 4K Monitor', 349.99, 10, 'Electronics'),
-('Keychron K2 Mechanical Keyboard', 79.50, 15, 'Accessories'),
+('Keychron K2 Mechanical Keyboard Pro', 79.50, 15, 'Accessories'),
 ('Sony WH-1000XM5 Noise Canceling Headphones', 399.99, 8, 'Audio'),
 ('Anker USB-C to HDMI Cable', 15.99, 50, 'Accessories'),
 ('Apple iPad Air 11-inch M2', 599.00, 0, 'Tablets'),
-('Anker 65W GaN Fast Charger', 35.50, 40, 'Accessories'),
+('Anker 65W GaN Fast Charger Pro', 35.50, 40, 'Accessories'),
 ('Samsung Galaxy Tab S9', 799.99, 5, 'Tablets'),
 ('Aluminum Ergonomic Laptop Stand', 45.00, 0, 'Office Supplies'),
 ('LG 34-inch Curved UltraWide Monitor', 499.99, 12, 'Electronics');
 
 -- 4. SELECT PRODUCTS WITH PRICE > 100
-SELECT * FROM products 
+SELECT * FROM products
 WHERE price > 100;
 
--- 5. UPDATE PRODUCT PRICE
-UPDATE products 
-SET price = 109.99 
+-- 5. SELECT WITH BETWEEN (price range 50 to 400)
+SELECT * FROM products
+WHERE price BETWEEN 50 AND 400;
+
+-- 6. SELECT WITH LIKE (names containing 'Pro')
+SELECT * FROM products
+WHERE name LIKE '%Pro%';
+
+-- 7. SELECT WITH IN (specific categories)
+SELECT * FROM products
+WHERE category IN ('Electronics', 'Accessories');
+
+-- 8. UPDATE PRODUCT PRICE
+UPDATE products
+SET price = 109.99
 WHERE id = 1;
 
--- 6. DELETE OUT-OF-STOCK PRODUCTS
-DELETE FROM products 
+-- 9. DELETE OUT-OF-STOCK PRODUCTS
+DELETE FROM products
 WHERE stock = 0;
 
--- 7. VERIFY FINAL TABLE STATE
+-- 10. VERIFY FINAL TABLE STATE
 SELECT * FROM products;
