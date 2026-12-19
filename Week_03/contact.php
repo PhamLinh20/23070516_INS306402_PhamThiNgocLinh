@@ -1,4 +1,10 @@
 <?php
+/*
+ * Student Name: Pham Thi Ngoc Linh
+ * Student ID: 23070516
+ * Assignment: INS3064 - Week 03 - Exercise A (Contact Form)
+ */
+
 $errors = [];
 $success = false;
 
@@ -25,11 +31,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 		$errors['email'] = 'Please enter a valid email address.';
 	}
 
-	$phoneDigits = preg_replace('/\D/', '', $phone);
 	if ($phone === '') {
 		$errors['phone'] = 'Please enter your phone number.';
-	} elseif (!preg_match('/^[0-9+().\s-]+$/', $phone) || strlen($phoneDigits) < 7 || strlen($phoneDigits) > 15) {
-		$errors['phone'] = 'Please enter a valid phone number.';
+	} elseif (!preg_match('/^\d{10,11}$/', $phone)) {
+		$errors['phone'] = 'Phone number must be 10 to 11 digits.';
 	}
 
 	if ($message === '') {
@@ -116,7 +121,10 @@ function oldValue(string $value): string
 
 		<?php if ($success): ?>
 			<div class="success-message" role="status">
-				Thank you, <?= oldValue($name) ?>. Your message has been sent successfully.
+				<p><strong>Thank you, <?= oldValue($name) ?>!</strong> Your message has been sent successfully.</p>
+				<p><strong>Email:</strong> <?= oldValue($email) ?></p>
+				<p><strong>Phone:</strong> <?= oldValue($phone) ?></p>
+				<p><strong>Message:</strong> <?= nl2br(oldValue($message)) ?></p>
 			</div>
 		<?php elseif (!empty($errors)): ?>
 			<div class="error-summary" role="alert">Please correct the errors below.</div>
@@ -137,7 +145,7 @@ function oldValue(string $value): string
 				</div>
 
 				<div class="form-group">
-					<label for="phone">Phone number *</label>
+					<label for="phone">Phone number (10–11 digits) *</label>
 					<input type="tel" id="phone" name="phone" value="<?= oldValue($phone) ?>" class="<?= isset($errors['phone']) ? 'error-field' : '' ?>" required>
 					<?php if (isset($errors['phone'])): ?><p class="error-message"><?= oldValue($errors['phone']) ?></p><?php endif; ?>
 				</div>
