@@ -1,10 +1,4 @@
 <?php
-/*
- * Student Name: Pham Thi Ngoc Linh
- * Student ID: 23070516
- * Date: 2026-12-20
- * Assignment: INS3064 - Week 02 - Exercise B (Multiplication Table)
- */
 
 $startNumber = 2;   // First table to print
 $endNumber   = 9;   // Last table to print
