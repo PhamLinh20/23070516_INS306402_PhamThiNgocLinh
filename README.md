@@ -6,7 +6,7 @@
 
 ## Demo Videos
 
-- [Week 1 – Week 7 Demo Playlist](https://youtube.com/playlist?list=PLYznBOyUvSrw&si=9jszrPPp-D9eA3Tl)
+- [INS3064 - 23070516 - Pham Thi Ngoc Linh](https://youtube.com/playlist?list=PLYznBOyUvSrw&si=9jszrPPp-D9eA3Tl)
 
 ## Weekly Summary
 
